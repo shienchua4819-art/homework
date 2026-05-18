@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            grid-template-rows: repeat(6, 100px);
+        }
+
+        .container .div:nth-child(even) {
+            background-color: rgb(45, 229, 45);
+            background-color: aquamarine;
+
+        }
+
+        .container div :nth-child(odd) {
+            background-color: rgb(230, 45, 45);
+            border: 2px solid black;
+
+        }
+
+        .container2 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-areas:
+                "header header header header header"
+                "img1 img2 img3 img4 img5"
+        }
+    </style>
+    <div class="container">
+        <div>Item 1</div>
+        <div style="background-color: red;">Item 2</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 5</div>
+        <div>Item 6</div>
+        <div>Item 7</div>
+        <div>Item 8</div>
+        <div>Item 9</div>
+        <div>Item 10</div>
+        <div>Item 11</div>
+        <div>Item 12</div>
+        <div>Item 13</div>
+        <div>Item 14</div>
+        <div>Item 15</div>
+        <div>Item 16</div>
+        <div>Item 17</div>
+        <div>Item 18</div>
+        <div>Item 19</div>
+        <div>Item 20</div>
+        <div>Item 21</div>
+        <div>Item 22</div>
+        <div>Item 23</div>
+        <div>Item 24</div>
+        <div>Item 25</div>
+        <div>Item 26</div>
+        <div>Item 27</div>
+        <div>Item 28</div>
+        <div>Item 29</div>
+        <div>Item 30</div>
+        <div>Item 31</div>
+        <div>Item 32</div>
+        <div>Item 33</div>
+        <div>Item 34</div>
+        <div>Item 35</div>
+        <div>Item 36</div>
+        <div>Item 37</div>
+        <div>Item 38</div>
+        <div>Item 39</div>
+        <div>Item 40</div>
+        <div>Item 41</div>
+        <div>Item 42</div>
+    </div>
+</body>
+
+</html>
